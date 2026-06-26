@@ -78,7 +78,7 @@
 
 @push('scripts')
 <script>
-    // Update slug otomatis saat nama diubah (opsional di edit)
+    
     const nameInput = document.getElementById('name');
     const slugInput = document.getElementById('slug');
 

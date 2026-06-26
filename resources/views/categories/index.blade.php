@@ -60,7 +60,7 @@
                         <td class="py-3 text-center">
                             <div class="d-flex justify-content-center gap-1">
                                 <a href="{{ route('categories.edit', $category) }}"
-                                   class="btn btn-sm btn-outline-warning" title="Edit">
+                                class="btn btn-sm btn-outline-warning" title="Edit">
                                     <i class="bi bi-pencil"></i>
                                 </a>
                                 {{-- Tombol hapus dengan Bootstrap Modal --}}
